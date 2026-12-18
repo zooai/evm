@@ -10,9 +10,9 @@ permissions:
   packages: write
 
 env:
-  GOPRIVATE: "github.com/luxfi/*"
-  GONOSUMDB: "github.com/luxfi/*"
-  GONOSUMCHECK: "github.com/luxfi/*"
+  GOPRIVATE: "lux.network/*,hanzo.ai/*,zap-proto.io/*,zoo.ngo/*"
+  GONOPROXY: "lux.network/*,hanzo.ai/*,zap-proto.io/*,zoo.ngo/*"
+  GONOSUMDB: "lux.network/*,hanzo.ai/*,zap-proto.io/*,zoo.ngo/*"
 
 jobs:
   build-and-push:

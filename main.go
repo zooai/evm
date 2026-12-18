@@ -21,38 +21,38 @@ import (
 	"path/filepath"
 	"strconv"
 
-	"github.com/luxfi/evm/plugin/evm"
-	"github.com/luxfi/evm/plugin/runner"
-	"github.com/luxfi/node/app"
-	"github.com/luxfi/node/config"
-	nodeversion "github.com/luxfi/node/version"
-	luxversion "github.com/luxfi/version"
+	"lux.network/evm/plugin/evm"
+	"lux.network/evm/plugin/runner"
+	"lux.network/node/app"
+	"lux.network/node/config"
+	nodeversion "lux.network/node/version"
+	luxversion "lux.network/version"
 	"github.com/spf13/pflag"
 	"golang.org/x/term"
 
 	// Zoo precompiles -- blank imports trigger init() registration.
 
 	// Post-quantum cryptography (NIST PQC standards)
-	_ "github.com/luxfi/precompile/blake3"
-	_ "github.com/luxfi/precompile/mldsa"
-	_ "github.com/luxfi/precompile/mlkem"
-	_ "github.com/luxfi/precompile/mldsa"
-	_ "github.com/luxfi/precompile/mlkem"
-	_ "github.com/luxfi/precompile/slhdsa"
-	_ "github.com/luxfi/precompile/slhdsa"
+	_ "lux.network/precompile/blake3"
+	_ "lux.network/precompile/mldsa"
+	_ "lux.network/precompile/mlkem"
+	_ "lux.network/precompile/mldsa"
+	_ "lux.network/precompile/mlkem"
+	_ "lux.network/precompile/slhdsa"
+	_ "lux.network/precompile/slhdsa"
 
 	// Threshold signatures
-	_ "github.com/luxfi/precompile/cggmp21"
-	_ "github.com/luxfi/precompile/frost"
-	_ "github.com/luxfi/precompile/corona"
+	_ "lux.network/precompile/cggmp21"
+	_ "lux.network/precompile/frost"
+	_ "lux.network/precompile/corona"
 
 	// Curves
-	_ "github.com/luxfi/precompile/ed25519"
-	_ "github.com/luxfi/precompile/secp256r1"
-	_ "github.com/luxfi/precompile/sr25519"
+	_ "lux.network/precompile/ed25519"
+	_ "lux.network/precompile/secp256r1"
+	_ "lux.network/precompile/sr25519"
 
 	// DEX precompile (V4 pool manager at 0x9010)
-	_ "github.com/luxfi/precompile/dex"
+	_ "lux.network/precompile/dex"
 )
 
 // version is the zoo-evm release version.
